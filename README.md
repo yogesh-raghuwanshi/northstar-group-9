@@ -1,1 +1,0 @@
-# northstar-group-9
