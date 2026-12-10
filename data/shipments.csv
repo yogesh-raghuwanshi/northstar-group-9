@@ -1,0 +1,8 @@
+record_id,shipment_id,order_id,carrier,status,eta,source
+SHR-2001,SHP-2001,ORD-2001,Nordline Freight,scheduled,2026-12-17,carrier
+SHR-2002,SHP-2002,ORD-2002,Nordline Freight,scheduled,2026-12-19,carrier
+SHR-2041,SHP-2004,ORD-2004,Atlas Logistics,in_transit,2026-12-14,carrier
+SHR-2042,SHP-2004,ORD-2004,Atlas Logistics,delayed,2027-01-08,erp
+SHR-2005,SHP-2005,ORD-2005,Kite Express,scheduled,2026-12-16,carrier
+SHR-2006,SHP-2006,ORD-2006,Kite Express,scheduled,2026-12-21,carrier
+SHR-2007,SHP-2007,ORD-2007,Nordline Freight,scheduled,2026-12-22,carrier
